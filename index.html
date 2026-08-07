@@ -1,0 +1,32 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer rel="preload"></script>
+    <script src="https://kit.fontawesome.com/63554d2e5a.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <section class="register">
+        <h1 id="registration" >Registration</h1>
+        <p id="icon"><input class="registerUsername" id="input" type="text" placeholder="Enter your Username"><i class="fa-solid fa-circle-user"></i></p> 
+        <p id="icon"><input class="registerEmail" id="input" type="email" placeholder="Enter your Email"><i class="fa-solid fa-envelope"></i></p>
+        <p id="icon"><input class="registerPassword" id="input" type="password" placeholder="Enter your Password"><i class="fa-solid fa-lock"></i></p>
+        <h2 id="checkText"><input type="checkbox" id="check"> <label id="checkLabel" for="remember">Remember me</label></h2>
+        <button id="registerButton" type="submit" onclick="showRegisterInfo()">Register</button>
+        <h2 id="loginText">Already have an account? Press here <a id="toLogin" href="#" onclick="showLogin()">Login</a></h2>
+    </section>
+
+    <section class="login">
+        <h1 id="login" >Login</h1>
+        <p id="icon"><input class="loginUsername" id="input" type="text" placeholder="Enter your Username"><i class="fa-solid fa-circle-user"></i></p> 
+        <p id="icon"><input class="loginPassword" id="input" type="password" placeholder="Enter your Password"><i class="fa-solid fa-lock"></i></p>
+        <h2 id="checkText"><input type="checkbox" id="check"> <label id="checkLabel" for="remember">Remember me</label></h2>
+        <button id="registerButton" type="submit" onclick="showLoginInfo()">Login</button>
+        <h2 id="loginText">Are you new? Register by pressing here <a id="toLogin" href="#" onclick="showRegister()">Register</a></h2>
+    </section>
+
+</body>
+</html>
